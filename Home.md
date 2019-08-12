@@ -1,5 +1,4 @@
-Welcome to the L2Programming wiki!
-
+Program = rocket lander
 How to play
 
 how to win
