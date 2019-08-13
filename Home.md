@@ -1,4 +1,4 @@
-Program = rocket lander
+Program = alien invader
 How to play
 
 how to win
